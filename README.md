@@ -1,9 +1,14 @@
 # GPS SOLUTIONS
 
-- Rebranding ID: 68c53b563038621aa44c8041
-- User ID: 688cf7b5130ea625cccce778
-- App name: GPS SOLUTIONS
-- Product name: Button Sender
+GPS SOLUTIONS by GPS SOLUTIONS.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/d279d406-d509-48f1-a4ca-25b5b28991ac.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/d279d406-d509-48f1-a4ca-25b5b28991ac.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/68c53b563038621aa44c8041/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **GPS SOLUTIONS** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/68c53b563038621aa44c8041/releases/latest) and reinstall.
